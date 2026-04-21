@@ -66,7 +66,7 @@ flowchart TB
     end
 
     subgraph STATE["💾 LangGraph State"]
-        S[messages | intent | name | email | platform | lead_captured]
+        S[messages, intent, name, email, platform, lead_captured]
     end
 
     subgraph OUTPUT["📤 Output Layer"]
