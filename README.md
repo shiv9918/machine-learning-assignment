@@ -31,6 +31,7 @@
 ---
 
 ## ✨ Overview
+- [🎬 Project Demo Video on Google Drive](#-project-demo-video-on-google-drive)
 
 **AutoStream AI Agent** is an intelligent conversational assistant built for a SaaS video editing platform. It automates the entire **social-to-lead pipeline** using a stateful agentic graph, powered by Groq's ultra-fast Llama 3.3 70B LLM.
 
@@ -416,3 +417,20 @@ stateDiagram-v2
 **Made with ❤️ by Shivam Mishra** | [View my other projects →](https://github.com/shiv9918?tab=repositories)
 
 </div>
+
+
+---
+
+### 🎬 Project Demo Video on Google Drive
+
+> Watch the complete project demo video showcasing the AutoStream AI Agent in action:
+
+<div align="center">
+
+[![Google Drive](https://img.icons8.com/color/96/google-drive.png)](https://drive.google.com/file/d/1ChbEJji7lMxjL9p7louqAGC1GLo_Lzm2/view?usp=sharing)
+
+[🎬 Watch Demo Video →](https://drive.google.com/file/d/1ChbEJji7lMxjL9p7louqAGC1GLo_Lzm2/view?usp=sharing)
+
+</div>
+
+---
